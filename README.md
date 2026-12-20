@@ -1,3 +1,3 @@
 **Yo! I'm Kush**
 
-*segfault is just a plot twist.*
+*umm, i think engineering is mostly being stuck for a while, then not.*
