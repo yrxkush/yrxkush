@@ -4,6 +4,12 @@
 
 `backend` // `linux` // `ai-ml`
 
-cs student. building things, breaking them, writing about it sometimes.
+**things i made**
+- [SentinelVision](#): AI off-road navigation. 2nd runner-up at TechnoMania 2.0
+- [Eventra](#): event booking platform, FastAPI + MongoDB
+- [Finite](#): AI study tutor, FastAPI + MongoDB + Groq
 
-[site](https://yrxkush.vercel.app) · [x (twitter)](https://x.com/yrxkush?s=20) · [linkedin](#)
+**stack**
+python · java · fastapi · mongodb · linux · git
+
+[site](https://yrxkush.vercel.app) · [x (twitter)](https://x.com/yrxkush?s=20)
