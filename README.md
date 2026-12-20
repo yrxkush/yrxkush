@@ -4,6 +4,6 @@
 
 `backend` // `linux` // `ai-ml`
 
-cs student. building things, breaking them, writing about it sometimes.
 
-[site](https://yrxkush.vercel.app) · [x (twitter)](https://x.com/yrxkush?s=20) · [linkedin](#)
+
+[site](https://yrxkush.vercel.app) · [x (twitter)](https://x.com/yrxkush?s=20) 
